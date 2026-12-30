@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "runpod-guard"
+version = "0.1.0"
+description = "Start Runpod Pods only with a spending cap and a verified stop time"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+runpod-guard = "runpod_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
